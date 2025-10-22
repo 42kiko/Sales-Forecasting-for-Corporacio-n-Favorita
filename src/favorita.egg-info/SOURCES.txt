@@ -1,0 +1,8 @@
+pyproject.toml
+src/favorita/__init__.py
+src/favorita/utils.py
+src/favorita.egg-info/PKG-INFO
+src/favorita.egg-info/SOURCES.txt
+src/favorita.egg-info/dependency_links.txt
+src/favorita.egg-info/requires.txt
+src/favorita.egg-info/top_level.txt

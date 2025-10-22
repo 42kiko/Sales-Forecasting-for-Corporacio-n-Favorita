@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "favorita"
+version = "0.1.0"
+description = "Corporación Favorita Forecasting"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Kiko" }]
+
+dependencies = [
+    "pandas",
+    "numpy",
+    "pyarrow",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

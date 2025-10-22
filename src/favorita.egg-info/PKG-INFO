@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: favorita
+Version: 0.1.0
+Summary: Corporación Favorita Forecasting
+Author: Kiko
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: pyarrow
