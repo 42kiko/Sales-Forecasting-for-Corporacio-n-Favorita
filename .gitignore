@@ -3,3 +3,8 @@
 *.parquet
 data/
 ../data/
+# Large data files
+*.csv
+*.parquet
+data/
+notebooks/*.parquet
